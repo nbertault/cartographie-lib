@@ -1,5 +1,11 @@
 package fr.cours.info.tp.ferroviaire.cartographie.models;
 
+/**
+ * Représente une gare du réseau ferroviaire.
+ *
+ * <p>Une gare porte un nom et dispose d'un nombre de quais sur lesquels les
+ * trains peuvent s'arrêter.</p>
+ */
 public class Gare {
     private String nom;
     private int nombreQuais;
